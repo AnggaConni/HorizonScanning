@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Same Theory, Same Technique. Why Are the Results So Different? | Horizon Scan AI</title>
+    <meta name="description" content="Why can the same scientific principle or technique produce very different outcomes? Through six examples—from thermal paste, carburetors, and concrete to military-style training, public-health fear appeals, and exposure therapy—this article explores the role of context, parameters, human factors, monitoring, feedback, and limits. Knowing a technique is not enough; competence means understanding when and how to apply it, and when to stop.">
+    <link rel="alternate" type="application/rss+xml" title="Horizon Scanning RSS" href="https://horizon-scanning.org/feed.xml">
+    <link rel="canonical" href="https://horizon-scanning.org/blog/article/same-theory-same-technique-why-are-the-results-so-different.html" />
+    
+    <!-- Open Graph / Facebook / LinkedIn / WA -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://horizon-scanning.org/blog/article/same-theory-same-technique-why-are-the-results-so-different.html">
+    <meta property="og:title" content="Same Theory, Same Technique. Why Are the Results So Different?">
+    <meta property="og:description" content="Why can the same scientific principle or technique produce very different outcomes? Through six examples—from thermal paste, carburetors, and concrete to military-style training, public-health fear appeals, and exposure therapy—this article explores the role of context, parameters, human factors, monitoring, feedback, and limits. Knowing a technique is not enough; competence means understanding when and how to apply it, and when to stop.">
+    <meta property="og:image" content="https://horizon-scanning.org/thum/dose.png">
+    <meta property="og:image:secure_url" content="https://horizon-scanning.org/thum/dose.png">
+    <meta property="og:image:alt" content="Same Theory, Same Technique. Why Are the Results So Different?">
+    <meta property="og:image:type" content="image/png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://horizon-scanning.org/blog/article/same-theory-same-technique-why-are-the-results-so-different.html">
+    <meta name="twitter:title" content="Same Theory, Same Technique. Why Are the Results So Different?">
+    <meta name="twitter:description" content="Why can the same scientific principle or technique produce very different outcomes? Through six examples—from thermal paste, carburetors, and concrete to military-style training, public-health fear appeals, and exposure therapy—this article explores the role of context, parameters, human factors, monitoring, feedback, and limits. Knowing a technique is not enough; competence means understanding when and how to apply it, and when to stop.">
+    <meta name="twitter:image" content="https://horizon-scanning.org/thum/dose.png">
+    <meta name="twitter:image:alt" content="Same Theory, Same Technique. Why Are the Results So Different?">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- ============================================== -->
+    <!-- SCRIPT AUTO-TRANSLATE BERDASARKAN BAHASA BROWSER -->
+    <!-- ============================================== -->
+    <style>
+        /* Sembunyikan banner bawaan Google Translate agar tampilan tetap rapi */
+        .VIpgJd-ZVi9od-ORHb-OEVmcd { display: none !important; }
+        .goog-te-banner-frame.skiptranslate { display: none !important; }
+        body { top: 0 !important; }
+    </style>
+    <script>
+        // Deteksi bahasa browser
+        var userLang = navigator.language || navigator.userLanguage;
+        var langCode = userLang.split('-')[0];
+        var pageLang = 'en'; // Asumsi bahasa asli konten Anda adalah English
+
+        // Jika bahasa browser BUKAN bahasa asli, dan belum diset, paksakan translate
+        if (langCode !== pageLang && document.cookie.indexOf('googtrans=') === -1) {
+            document.cookie = "googtrans=/" + pageLang + "/" + langCode + "; path=/;";
+            document.cookie = "googtrans=/" + pageLang + "/" + langCode + "; path=/; domain=" + location.hostname + ";";
+        }
+    </script>
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <!-- ============================================== -->
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        navy: { 800: '#1e293b', 900: '#0f172a', 950: '#020617' },
+                        teal: { 400: '#2dd4bf', 500: '#14b8a6', 600: '#0d9488' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- CUSTOM CSS UNTUK RICH TEXT -->
+    <style>
+        .prose table { width: 100%; border-collapse: collapse; margin-top: 2rem; margin-bottom: 2rem; }
+        .prose th, .prose td { border: 1px solid #e2e8f0; padding: 1rem; text-align: left; }
+        .prose th { background-color: #f8fafc; color: #0f172a; font-weight: 700; }
+        .prose tr:nth-child(even) { background-color: #f8fafc; }
+        
+        .table-responsive { overflow-x: auto; width: 100%; border-radius: 0.5rem; box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1); border: 1px solid #e2e8f0; }
+        .table-responsive table { margin: 0; border: none; }
+
+        .callout { padding: 1.5rem; border-radius: 0.75rem; margin: 2rem 0; border-left: 4px solid #0d9488; background-color: #f0fdfa; }
+        .callout h4 { margin-top: 0 !important; color: #0f172a !important; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+        .callout p:last-child { margin-bottom: 0 !important; }
+
+        .prose blockquote { border-left-color: #0d9488; font-style: normal; background-color: #f8fafc; padding: 1rem 1.5rem; border-radius: 0 0.75rem 0.75rem 0; color: #334155; }
+        .prose blockquote p { margin: 0; }
+
+        .chart-container { background: white; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 2rem; margin: 2.5rem 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); text-align: center; }
+        .chart-container img { margin: 0 auto; border-radius: 0.5rem; }
+        .chart-caption { font-size: 0.875rem; color: #64748b; margin-top: 1rem; text-align: center; font-style: italic; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+    
+    <!-- Element Google Translate Tersembunyi -->
+    <div id="google_translate_element" style="display:none;"></div>
+
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm notranslate">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="../../index.html" class="flex items-center gap-2">
+                    <i class="ph ph-radar text-teal-600 text-2xl"></i>
+                    <span class="font-bold text-lg text-navy-900 tracking-tight">HorizonScan<span class="text-teal-600">AI</span></span>
+                </a>
+                <a href="../../blog.html" class="text-sm font-bold text-slate-600 hover:text-teal-600 flex items-center gap-1 transition-colors">
+                    <i class="ph-bold ph-arrow-left"></i> Back to Articles
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8">
+        <span class="inline-block bg-teal-100 text-teal-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4 shadow-sm notranslate">
+            Systems Thinking, Systems Engineering, Mechanical Engineering, Human Factors, Behavioral Science, Psychology, Public Health, Critical Thinking, Complex Systems
+        </span>
+        <h1 class="text-3xl md:text-5xl font-extrabold text-navy-900 mb-6 leading-tight">Same Theory, Same Technique. Why Are the Results So Different?</h1>
+        
+        <div class="flex items-center gap-4 text-sm text-slate-500 font-medium notranslate">
+            <div class="flex items-center gap-2">
+                <i class="ph-fill ph-user-circle text-xl text-slate-400"></i> Angga Conni Saputra
+            </div>
+            <span>•</span>
+            <div class="flex items-center gap-2">
+                <i class="ph-fill ph-calendar-blank text-lg text-slate-400"></i> December 4, 2026
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+        <img src="https://horizon-scanning.org/thum/dose.png" alt="Same Theory, Same Technique. Why Are the Results So Different?" class="w-full h-auto rounded-2xl shadow-lg border border-slate-200" onerror="this.src='https://via.placeholder.com/1200x600/0f172a/ffffff?text=HorizonScan+AI'">
+    </div>
+
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
+        <article class="prose prose-slate prose-lg max-w-none 
+            prose-headings:text-navy-900 prose-headings:font-bold 
+            prose-a:text-teal-600 hover:prose-a:text-teal-500 prose-a:font-semibold prose-a:no-underline hover:prose-a:underline
+            prose-img:rounded-xl prose-img:shadow-md
+            prose-li:marker:text-teal-500">
+            
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same Theory, Same Technique. Why Are the Results So Different?</title>
+<style>
+:root{--ink:#17243b;--muted:#64748b;--navy:#071426;--blue:#1479d4;--cyan:#55d6ee;--red:#e5485d;--orange:#ffb13b;--green:#159b72;--paper:#f4f7fb;--line:#dce5ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.article{max-width:1000px;margin:auto;background:#fff;box-shadow:0 16px 60px #10213a12}
+.hero{padding:clamp(30px,7vw,76px);background:radial-gradient(circle at 90% 10%,#1a5682 0,transparent 32%),linear-gradient(135deg,#071426,#102b4b 62%,#123d60);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff25;border-radius:50%;right:-130px;bottom:-230px;box-shadow:0 0 0 32px #ffffff09,0 0 0 72px #ffffff06}
+.kicker{font-size:.76rem;letter-spacing:.19em;text-transform:uppercase;color:#80e6f5;font-weight:850}
+h1{font-size:clamp(2.15rem,6vw,4.5rem);line-height:1.02;letter-spacing:-.055em;max-width:850px;margin:.45em 0 .35em}
+.subtitle{font-size:clamp(1.05rem,2.2vw,1.3rem);line-height:1.5;color:#d8eaff;max-width:760px;margin:0}
+.hero-quote{margin-top:28px;padding:17px 20px;border-left:4px solid var(--orange);background:#ffffff12;max-width:780px;font-weight:650}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.hero-tags span{border:1px solid #ffffff35;background:#ffffff10;padding:5px 10px;border-radius:999px;font-size:.78rem;color:#d6efff}
+.body{padding:clamp(22px,5.5vw,62px)}h2{font-size:clamp(1.55rem,3.3vw,2.15rem);line-height:1.18;letter-spacing:-.035em;color:#102d4d;margin:2.15em 0 .55em}h3{font-size:1.2rem;color:#145b91;margin:1.55em 0 .35em}p{margin:.75em 0}strong{color:#103d68}a{color:#096bb7;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#e5485d}
+.lead{font-size:1.12rem;color:#31465f}.callout{padding:19px 22px;border:1px solid #cfe4f7;background:#f0f8ff;border-radius:15px;margin:1.4em 0}.callout.red{border-color:#ffd1d7;background:#fff3f4}.callout.green{border-color:#c4eddd;background:#effbf6}.callout.dark{background:#0d2744;color:#eaf5ff;border-color:#0d2744}.callout.dark strong{color:#7de5f3}
+.quote{padding:17px 22px;border-left:4px solid var(--blue);background:#eff7ff;border-radius:0 12px 12px 0;font-size:1.08rem;font-weight:750;color:#164c78;margin:1.4em 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:1.2em 0}.mini{border:1px solid var(--line);border-radius:15px;padding:17px;background:#fff}.mini h3{margin:.1em 0 .4em}.mini .tag{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:850;color:var(--blue)}
+.diagram{margin:1.5em 0;padding:18px;background:#f5f9fd;border:1px solid #d9e6f2;border-radius:18px}.diagram-title{font-weight:850;color:#12466e;margin-bottom:8px}.svg-wrap{width:100%;overflow-x:auto}.svg-wrap svg{display:block;width:100%;height:auto;min-width:600px}.caption{font-size:.88rem;color:var(--muted);margin:.65em 0 0}
+ul,ol{padding-left:1.3em}li{margin:.45em 0}.table-wrap{overflow-x:auto;margin:1.2em 0}table{border-collapse:collapse;width:100%;min-width:650px}th,td{padding:12px 14px;border:1px solid #d9e5ef;text-align:left;vertical-align:top}th{background:#eaf4fc;color:#164c78}tr:nth-child(even) td{background:#fbfdff}
+.source-list li{margin:.7em 0}.source-list small{display:block;color:var(--muted);font-size:.86rem}
+.closing{margin-top:2em;padding:clamp(22px,4vw,34px);border-radius:20px;background:linear-gradient(135deg,#0b2440,#14517a);color:#fff}.closing h2{color:#fff;margin:.1em 0 .5em}.closing p{color:#e3f2ff}.closing strong{color:#80e6f5}
+.footer{border-top:1px solid var(--line);margin-top:35px;padding-top:20px;color:var(--muted);font-size:.88rem}
+.nav{position:fixed;left:16px;top:50%;transform:translateY(-50%);width:220px;max-height:75vh;overflow:auto;background:#fffffff2;backdrop-filter:blur(12px);border:1px solid #d7e5f1;border-radius:14px;box-shadow:0 12px 35px #0c28401c;padding:12px;z-index:10}.nav b{display:block;padding:5px 7px 10px;color:#164c78}.nav a{display:block;padding:6px 8px;text-decoration:none;color:#526a83;font-size:.78rem;line-height:1.35;border-radius:8px}.nav a:hover,.nav a.active{background:#eaf4fc;color:#075b9d;font-weight:750}.nav-toggle{position:fixed;left:16px;top:16px;z-index:11;border:0;border-radius:10px;padding:10px 13px;background:#1479d4;color:white;font-weight:800;cursor:pointer}
+body.nav-hidden .nav{transform:translate(-260px,-50%);opacity:0;pointer-events:none}
+@media(max-width:1180px){.nav{display:none}.nav-toggle{display:none}}
+@media(max-width:650px){.body{padding:22px 18px}.grid{grid-template-columns:1fr}.hero{padding:32px 22px}.hero h1{font-size:2.45rem}.diagram{padding:12px}}
+</style>
+</head>
+<body>
+<button class="nav-toggle" id="navToggle">☰ Hide contents</button>
+<nav class="nav" id="nav"><b>IN THIS ARTICLE</b><div id="navLinks"></div></nav>
+<main class="article">
+<header class="hero">
+<div class="kicker">Systems Thinking • Engineering • Human Factors</div>
+<h1>Same Theory, Same Technique. Why Are the Results So Different?</h1>
+<p class="subtitle">Six examples from the physical and human worlds show why a principle is never the whole story.</p>
+<div class="hero-quote">“But if everyone uses the same theory, why do some get great results and others get disasters?”<br><br>Good question. The answer is not that the theory changes. It is that conditions, parameters, implementation, and limits change.</div>
+<div class="hero-tags"><span>3 physical examples</span><span>3 human examples</span><span>One systems-thinking lesson</span></div>
+</header>
+<article class="body">
+<p class="lead">In my previous post, I argued that complex systems draw on multiple disciplines at once. Mechanical engineering, robotics, mentalism, and social engineering may all require different combinations of physics, psychology, mathematics, communication, materials science, and more.</p>
+<p>Then comes the sharper question: if people use the same theory—or even the same technique—why can the outcomes be so different?</p>
+<p>Because a theory describes relationships under certain assumptions. It does not automatically choose the right settings, account for every environment, identify every constraint, or guarantee that a person applying it understands the system.</p>
+<div class="callout"><strong>The distinction:</strong> A principle is not a complete operating manual. To apply it responsibly, we also need context, parameters, boundary conditions, feedback, and a way to recognize when something is going wrong.</div>
+
+<h2>Part I — The Physical World</h2>
+<h3>1. Thermal paste: more is not automatically better</h3>
+<p>Thermal interface material (TIM), commonly called thermal paste in PC building, is used to fill microscopic surface gaps between a processor and its cooler. Those tiny gaps can trap air, and air is a poor conductor of heat compared with the materials used in the interface. A suitable TIM helps reduce that contact resistance.</p>
+<p>But the goal is not to create a thick cushion of paste. The goal is to form the appropriate interface for the particular processor, cooler, and product instructions. Too little material can leave unfilled regions; too much can create an unnecessarily thick layer or spill beyond the contact area. Uneven mounting pressure, an unsuitable product, or poor installation can also compromise contact.</p>
+<p>Intel's consumer guidance warns that applying too much thermal paste can reduce its effectiveness because it keeps the metal surfaces farther apart. AMD's package guidance likewise emphasizes that the appropriate amount and mounting pressure matter. Fuji Electric's power-module guidance makes the engineering point especially clearly: the required material, thickness, and pressure depend on the specific package and must follow its instructions.</p>
+<div class="diagram">
+<div class="diagram-title">Thermal interface: the target is a thin, continuous contact layer</div>
+<div class="svg-wrap"><svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of too little, appropriate and excessive thermal interface material between processor and heatsink">
+<defs><linearGradient id="metal" x2="0" y2="1"><stop stop-color="#a9c2d8"/><stop offset="1" stop-color="#52728f"/></linearGradient></defs>
+<g transform="translate(18 18)">
+<g><text x="130" y="25" text-anchor="middle" font-size="21" font-weight="800" fill="#173b5d">TOO LITTLE</text><rect x="20" y="65" width="220" height="45" rx="7" fill="url(#metal)"/><path d="M20 118 H240" stroke="#d94b5b" stroke-width="5" stroke-dasharray="18 16"/><rect x="20" y="155" width="220" height="55" rx="7" fill="#38516a"/><path d="M65 125 V148 M130 125 V148 M195 125 V148" stroke="#e5485d" stroke-width="4"/><text x="130" y="245" text-anchor="middle" font-size="16" fill="#a52e40">Gaps can remain</text></g>
+<g transform="translate(290 0)"><text x="130" y="25" text-anchor="middle" font-size="21" font-weight="800" fill="#087b61">APPROPRIATE</text><rect x="20" y="65" width="220" height="45" rx="7" fill="url(#metal)"/><rect x="20" y="113" width="220" height="10" rx="4" fill="#25b98a"/><rect x="20" y="130" width="220" height="55" rx="7" fill="#38516a"/><path d="M65 48 V62 M130 48 V62 M195 48 V62" stroke="#159b72" stroke-width="3"/><text x="130" y="245" text-anchor="middle" font-size="16" fill="#087b61">Thin, continuous layer</text></g>
+<g transform="translate(580 0)"><text x="130" y="25" text-anchor="middle" font-size="21" font-weight="800" fill="#b76a16">TOO MUCH</text><rect x="20" y="65" width="220" height="45" rx="7" fill="url(#metal)"/><rect x="20" y="113" width="220" height="42" rx="7" fill="#ffb13b"/><rect x="20" y="162" width="220" height="55" rx="7" fill="#38516a"/><path d="M20 132 Q0 132 0 160 M240 132 Q260 132 260 160" fill="none" stroke="#e5485d" stroke-width="7"/><text x="130" y="245" text-anchor="middle" font-size="16" fill="#a65d12">Excess thickness / spill</text></g>
+</g></svg></div>
+<p class="caption">Conceptual cross-section, not to scale. The correct amount and mounting method depend on the device and TIM manufacturer's specifications.</p>
+</div>
+<p>So the simplified claim “too much paste makes the computer die tomorrow” would be an exaggeration. The more accurate point is that incorrect application can increase thermal resistance or create installation problems; actual overheating depends on the complete cooling system, workload, protection mechanisms, and severity of the installation fault.</p>
+<div class="callout green"><strong>Lesson:</strong> Knowing that a material conducts heat is not enough. You must know how much to use, where it belongs, how it is compressed, and what the component manufacturer permits.</div>
+
+<h3>2. The carburetor: Bernoulli is part of the explanation, not the entire tuning process</h3>
+<p>A carburetor uses pressure differences and airflow through a venturi to draw fuel into the moving air stream. Bernoulli's principle helps explain the pressure-velocity relationship in that airflow. But a working carburetor is not “just Bernoulli.” Its behavior also depends on venturi geometry, fuel passages, jets, air bleeds, throttle position, engine demand, and the density of the incoming air.</p>
+<p>That is why the same basic principle can produce different engine behavior. A jet that is too small for the operating conditions can contribute to a lean mixture; a jet that is too large can make the mixture excessively rich. A lean mixture under high load can raise operating temperatures and, in some circumstances, contribute to engine damage. A rich mixture can waste fuel, produce smoke, foul spark plugs, and reduce performance.</p>
+<p>Altitude and weather matter because air density changes. Holley's technical tuning explanation describes how elevation, temperature, humidity, and atmospheric pressure affect the amount of oxygen entering the engine—and why carbureted engines may need adjustment when conditions change.</p>
+<div class="diagram">
+<div class="diagram-title">Carburetor tuning is a system of interacting variables</div>
+<div class="svg-wrap"><svg viewBox="0 0 900 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram showing air density, venturi, jet size and engine load influencing air fuel mixture and engine outcome">
+<defs><marker id="blueArr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#1479d4"/></marker></defs>
+<g font-family="Arial" text-anchor="middle">
+<g fill="#eaf4fc" stroke="#6aa9dc" stroke-width="2"><rect x="20" y="25" width="190" height="70" rx="14"/><rect x="245" y="25" width="190" height="70" rx="14"/><rect x="470" y="25" width="190" height="70" rx="14"/><rect x="695" y="25" width="185" height="70" rx="14"/></g>
+<g fill="#164c78" font-size="19" font-weight="700"><text x="115" y="55">Air density</text><text x="115" y="78" font-size="14">altitude / weather</text><text x="340" y="55">Venturi geometry</text><text x="340" y="78" font-size="14">airflow / pressure</text><text x="565" y="55">Jet &amp; fuel circuits</text><text x="565" y="78" font-size="14">fuel delivery</text><text x="787" y="55">Engine demand</text><text x="787" y="78" font-size="14">load / RPM</text></g>
+<path d="M115 95 V145 H450 M340 95 V145 M565 95 V145 M787 95 V145 H450 V175" fill="none" stroke="#1479d4" stroke-width="3" marker-end="url(#blueArr)"/>
+<rect x="270" y="180" width="360" height="70" rx="16" fill="#102d4d"/><text x="450" y="210" fill="white" font-size="22" font-weight="800">Air–fuel mixture</text><text x="450" y="233" fill="#cfeaff" font-size="15">must match operating conditions</text>
+<path d="M450 250 V275 H215 V294 M450 275 H685 V294" fill="none" stroke="#1479d4" stroke-width="3"/>
+<rect x="80" y="294" width="270" height="28" rx="8" fill="#dff7ed"/><rect x="550" y="294" width="270" height="28" rx="8" fill="#fff0e9"/>
+<text x="215" y="315" fill="#087b61" font-size="15" font-weight="700">Appropriate tune → smooth operation</text><text x="685" y="315" fill="#a64a30" font-size="15" font-weight="700">Poor tune → inefficiency / risk</text>
+</g></svg></div>
+<p class="caption">Simplified conceptual map. Real carburetor calibration is engine-specific; jet changes should be based on the manufacturer's guidance and measured operating conditions.</p>
+</div>
+<div class="callout green"><strong>Lesson:</strong> The physics did not change. The air density, engine, calibration, and operating conditions did.</div>
+
+<h3>3. Concrete: water, placement, and curing all matter</h3>
+<p>Concrete is not simply “cement, sand, gravel, and water.” Cement and water form a paste that binds aggregates; the mixture may also include supplementary cementitious materials, admixtures, and intentionally entrained air. The paste hardens through hydration—a chemical reaction between cementitious materials and water.</p>
+<p>The water-to-cementitious-materials ratio strongly affects the properties of the hardened concrete. The American Cement Association explains that unnecessarily high water content can dilute the paste and reduce strength and durability. But “use as little water as possible” is not a complete instruction either: the mix still has to be workable enough to be placed and consolidated properly.</p>
+<p>Then comes curing. The American Concrete Institute describes curing as maintaining moisture and temperature conditions so hydration can continue and the concrete can develop its intended properties. Poor moisture and temperature control can contribute to undesirable volume changes and cracking. Hot, dry, or windy conditions can increase evaporation and make placement and curing more challenging.</p>
+<p>Concrete also needs appropriate consolidation. If it is not properly consolidated, voids or honeycombing may remain. If it is loaded before it has developed the required strength, the structure may be damaged. The correct timing depends on the mix, element, curing conditions, and engineering requirements—not a universal number of days.</p>
+<div class="callout red"><strong>Important correction:</strong> “Concrete dries” is a misleading shorthand. Concrete gains strength mainly through hydration, not simply by drying out. Keeping the right moisture and temperature conditions is part of curing.</div>
+<div class="diagram">
+<div class="diagram-title">Concrete quality is built across the whole process</div>
+<div class="svg-wrap"><svg viewBox="0 0 900 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five-stage concrete quality process: proportioning, mixing, placement, consolidation and curing">
+<defs><marker id="gArr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#159b72"/></marker></defs>
+<g font-family="Arial" text-anchor="middle">
+<g fill="#eaf4fc" stroke="#7eafd8" stroke-width="2"><rect x="10" y="35" width="155" height="85" rx="13"/><rect x="190" y="35" width="155" height="85" rx="13"/><rect x="370" y="35" width="155" height="85" rx="13"/><rect x="550" y="35" width="155" height="85" rx="13"/><rect x="730" y="35" width="155" height="85" rx="13"/></g>
+<g fill="#164c78" font-size="18" font-weight="800"><text x="87" y="70">Proportion</text><text x="267" y="70">Mix</text><text x="447" y="70">Place</text><text x="627" y="70">Consolidate</text><text x="807" y="70">Cure</text></g>
+<g fill="#56728b" font-size="13"><text x="87" y="94">water / binder</text><text x="267" y="94">uniformity</text><text x="447" y="94">workability</text><text x="627" y="94">remove voids</text><text x="807" y="94">moisture / heat</text></g>
+<path d="M165 77 H185 M345 77 H365 M525 77 H545 M705 77 H725" stroke="#159b72" stroke-width="4" marker-end="url(#gArr)"/>
+<text x="450" y="166" fill="#087b61" font-size="20" font-weight="800">Every stage influences the final material</text>
+</g></svg></div>
+<p class="caption">A simplified process diagram based on cement-industry and ACI explanations. Actual specifications must be set by qualified concrete professionals for the project.</p>
+</div>
+<div class="callout green"><strong>Lesson:</strong> The chemistry is only one part. Mix design, placement, consolidation, curing, environment, and loading history shape the result.</div>
+
+<h2>Part II — The Human World</h2>
+<h3>4. Training under pressure versus bullying</h3>
+<p>Military, emergency-service, and other demanding training programs may use time pressure, physical exertion, strict routines, and challenging scenarios to assess or develop performance. But a training method is not defined only by what it looks like from the outside. Its purpose, design, supervision, safeguards, and response to warning signs matter.</p>
+<p>A responsible program should have clear training objectives, appropriately qualified instructors, risk assessment, suitable progression, access to medical support, monitoring for signs of distress or illness, and clear authority to stop an activity. The details vary by activity and institution. No training objective makes unlimited exertion or humiliation acceptable.</p>
+<p>Copying the visible behavior—shouting, punishment exercises, sleep disruption, humiliation, or extreme physical pressure—without understanding the rules and safeguards is not faithful replication. It can become abuse or unsafe practice. “The instructor did it to me and I survived” is not a safety standard.</p>
+<p>There are documented cases in which training environments have been scrutinized after recruits died. An Associated Press investigation published in February 2025 identified at least 29 recruits who died during basic training at US law-enforcement academies over the previous decade; many deaths were associated with exertion, dehydration, heatstroke, or other conditions tied to intense exercise. The investigation is a warning about training safety and oversight—not proof that every demanding training program is abusive, or that every death has the same cause.</p>
+<p>In South Korea, the Yonhap report on the death of a conscript after a disciplinary drill described allegations that officers ordered a punishment exercise and failed to respond appropriately to the recruit's deteriorating condition. The Army said the session was not in accordance with its regulations. That distinction matters: physical exercises may be legitimate in one context, while their use as punishment, the conditions imposed, or the failure to stop can make a specific incident dangerous and unlawful.</p>
+<div class="callout red"><strong>Do not confuse resilience with damage tolerance.</strong> A trainee's collapse is not evidence that the training was successful. It is a signal that the person's condition needs immediate assessment.</div>
+<div class="diagram">
+<div class="diagram-title">Pressure can be structured—or it can become unsafe</div>
+<div class="svg-wrap"><svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison between structured training and unsafe coercive treatment">
+<g font-family="Arial">
+<rect x="18" y="18" width="420" height="260" rx="18" fill="#eafaf3" stroke="#8bd5b7" stroke-width="2"/><rect x="462" y="18" width="420" height="260" rx="18" fill="#fff0f1" stroke="#f2a3ad" stroke-width="2"/>
+<text x="228" y="55" text-anchor="middle" font-size="23" font-weight="800" fill="#087b61">STRUCTURED TRAINING</text><text x="672" y="55" text-anchor="middle" font-size="23" font-weight="800" fill="#b83248">UNSAFE PRACTICE</text>
+<g fill="#145b49" font-size="17"><text x="55" y="100">✓ Clear purpose and rules</text><text x="55" y="137">✓ Risk assessment</text><text x="55" y="174">✓ Qualified supervision</text><text x="55" y="211">✓ Health monitoring</text><text x="55" y="248">✓ Stop / modify when needed</text></g>
+<g fill="#9d3446" font-size="17"><text x="500" y="100">✕ Humiliation as a tool</text><text x="500" y="137">✕ No risk controls</text><text x="500" y="174">✕ Ignored warning signs</text><text x="500" y="211">✕ No meaningful stop point</text><text x="500" y="248">✕ Copying without competence</text></g>
+</g></svg></div>
+<p class="caption">Conceptual comparison of safeguards, not a claim that every institution follows identical procedures.</p>
+</div>
+<div class="callout green"><strong>Lesson:</strong> The existence of a technique does not authorize every use of it. Purpose, consent where applicable, proportionality, safety controls, supervision, and accountability matter.</div>
+
+<h3>5. Fear in public-health campaigns: warning people is not the same as helping them act</h3>
+<p>Fear is one possible component of risk communication. A warning about a serious disease or hazard can make a threat feel relevant. But the goal of a public-health campaign is not simply to make people frightened; it is to help people take an effective protective action.</p>
+<p>The US Centers for Disease Control and Prevention advises health communicators to make advice clear and actionable, and to ensure that recommended steps are realistic for the audience. Its crisis-communication guidance also notes that fear can sometimes motivate action, while uncertainty and inadequate information can leave people feeling helpless or lead them to respond in unhelpful ways.</p>
+<p>So compare two messages:</p>
+<div class="grid">
+<div class="mini"><div class="tag">Message A</div><h3>Threat without a path</h3><p>“This disease could kill you. Be afraid.”</p><p>It communicates danger but leaves the audience unsure what to do, whether action works, or where to get help.</p></div>
+<div class="mini"><div class="tag">Message B</div><h3>Threat plus a practical response</h3><p>“This disease can be serious. Here are the steps that reduce risk, where to get help, and how to access them.”</p><p>It links the warning to a feasible protective action.</p></div>
+</div>
+<p>That does not mean every frightening message automatically backfires, or that a moderate warning always succeeds. The effects depend on the audience, the threat, trust, available resources, the recommended behavior, and whether people believe the action can help. The CDC's practical guidance supports a simple design principle: make the next step clear, specific, and doable.</p>
+<div class="callout"><strong>Lesson:</strong> A campaign should not measure success by how frightened people feel. It should ask whether people understand the risk and can realistically take the protective action.</div>
+
+<h3>6. Exposure therapy versus forcing someone into their worst fear</h3>
+<p>Exposure therapy is a recognized psychological treatment in which a person confronts feared objects, situations, memories, or sensations in a planned therapeutic context. It can be useful for several anxiety-related problems. But exposure is not a single, one-size-fits-all procedure.</p>
+<p>The American Psychological Association describes different approaches, including graded exposure—starting with less difficult situations and progressing toward harder ones—and flooding, which begins with the most difficult item on a fear hierarchy. The existence of flooding as a recognized exposure approach does not mean that an untrained person should force someone into a terrifying situation without assessment, agreement, preparation, or clinical oversight.</p>
+<p>The NHS describes a gradual self-help approach: break a fear into steps, begin with a manageable situation, and work upward without rushing. In clinical care, the method, pace, and support should be selected for the individual and the problem being treated. Exposure is not the same as coercion, humiliation, or deliberately overwhelming someone outside a therapeutic plan.</p>
+<p>It is also too broad to claim that any intense exposure necessarily makes fear worse. Outcomes depend on the treatment design, the person, the condition, and the context. The responsible point is narrower: do not copy a clinical technique as a stunt. A treatment approach belongs within appropriate assessment, competence, consent, and support.</p>
+<div class="diagram">
+<div class="diagram-title">A graded exposure hierarchy: move at a clinically appropriate pace</div>
+<div class="svg-wrap"><svg viewBox="0 0 900 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Staircase diagram showing a gradual progression from easier to harder exposure steps">
+<g font-family="Arial">
+<path d="M35 265 H215 V220 H385 V175 H555 V130 H725 V85 H865" fill="none" stroke="#1479d4" stroke-width="5" stroke-linejoin="round"/>
+<rect x="35" y="220" width="180" height="45" rx="7" fill="#dff7ed"/><rect x="215" y="175" width="170" height="45" rx="7" fill="#c9f0e2"/><rect x="385" y="130" width="170" height="45" rx="7" fill="#b2e8d7"/><rect x="555" y="85" width="170" height="45" rx="7" fill="#9adfc9"/><rect x="725" y="40" width="140" height="45" rx="7" fill="#7ed4b8"/>
+<g fill="#145b49" font-size="16" font-weight="700" text-anchor="middle"><text x="125" y="248">Step 1</text><text x="300" y="203">Step 2</text><text x="470" y="158">Step 3</text><text x="640" y="113">Step 4</text><text x="795" y="68">Step 5</text></g>
+<text x="35" y="25" fill="#164c78" font-size="18" font-weight="800">START WITH A MANAGEABLE STEP</text><text x="865" y="305" text-anchor="end" fill="#164c78" font-size="18" font-weight="800">BUILD GRADUALLY, WITH SUPPORT</text>
+</g></svg></div>
+<p class="caption">Illustrative hierarchy only. A clinician should determine the appropriate treatment plan for an individual; this graphic is not a self-treatment protocol.</p>
+</div>
+<div class="callout green"><strong>Lesson:</strong> A technique can be evidence-based in one carefully designed context and inappropriate when copied without the clinical framework around it.</div>
+
+<h2>So, what is the pattern?</h2>
+<p>Across all six examples, the same broad principle emerges: the result is shaped by more than the name of a theory or technique. It depends on how the system is configured and what happens when real-world conditions differ from assumptions.</p>
+<div class="diagram">
+<div class="diagram-title">The five questions behind responsible application</div>
+<div class="svg-wrap"><svg viewBox="0 0 900 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five connected factors: dose and intensity, context and conditions, person or material, monitoring and feedback, stop conditions">
+<g font-family="Arial" text-anchor="middle">
+<g fill="#eaf4fc" stroke="#79add5" stroke-width="2"><rect x="8" y="40" width="165" height="110" rx="14"/><rect x="188" y="40" width="165" height="110" rx="14"/><rect x="368" y="40" width="165" height="110" rx="14"/><rect x="548" y="40" width="165" height="110" rx="14"/><rect x="728" y="40" width="165" height="110" rx="14"/></g>
+<g fill="#164c78" font-size="17" font-weight="800"><text x="90" y="82">DOSE</text><text x="90" y="107">&amp; intensity</text><text x="270" y="82">CONTEXT</text><text x="270" y="107">&amp; conditions</text><text x="450" y="82">SUBJECT</text><text x="450" y="107">person / material</text><text x="630" y="82">MONITOR</text><text x="630" y="107">&amp; feedback</text><text x="810" y="82">STOP</text><text x="810" y="107">conditions</text></g>
+<path d="M173 95 H185 M353 95 H365 M533 95 H545 M713 95 H725" stroke="#1479d4" stroke-width="4"/>
+<text x="450" y="196" fill="#087b61" font-size="21" font-weight="800">A technique is only as safe and effective as its application.</text>
+</g></svg></div>
+</div>
+<ul>
+<li><strong>Dose and intensity:</strong> How much pressure, material, heat, time, or exposure is appropriate?</li>
+<li><strong>Context and conditions:</strong> What changes with the environment, workload, altitude, temperature, or institution?</li>
+<li><strong>The person or material:</strong> What are its characteristics, tolerances, needs, and vulnerabilities?</li>
+<li><strong>Monitoring and feedback:</strong> How will we know whether the system is performing as intended—or beginning to fail?</li>
+<li><strong>Stop conditions:</strong> What warning signs require adjustment, suspension, or professional intervention?</li>
+</ul>
+<p>And there is one more factor: competence. People need to understand not only the procedure, but also why it works, what assumptions it relies on, and what can go wrong.</p>
+
+<h2>Same recipe, different heat</h2>
+<p>Think about cooking. Two people can use the same ingredients and the same recipe. One uses moderate heat and watches the pan. The other turns the burner to maximum and walks away. One gets dinner; the other gets charcoal.</p>
+<p>The recipe did not become false. The cook ignored a variable that mattered.</p>
+<p>That is why “same theory, same technique” does not necessarily mean “same conditions, same implementation, same outcome.”</p>
+
+<h2>Why interdisciplinary thinking matters</h2>
+<p>This is also why mentalists, social engineers, mechanical engineers, and robotics engineers may need to combine knowledge from several disciplines. Each field helps explain a different part of the system.</p>
+<p>Physics can describe forces, heat, energy, and motion. Materials science helps explain how substances behave under stress. Psychology can help explain perception, learning, emotion, and decision-making. Sociology and anthropology can help explain group dynamics and cultural context. Control theory and systems engineering help coordinate components, feedback, and performance.</p>
+<p>But combining disciplines does not mean randomly mixing every theory into every problem. It means selecting the relevant concepts, understanding their assumptions, checking how they interact, and testing the result against evidence. Interdisciplinary work should make the model more accurate—not merely more complicated.</p>
+<div class="callout dark"><strong>Complexity is not automatically sophistication.</strong><br>Good systems thinking is not “use every theory.” It is “use the right knowledge, at the right level, for the right conditions—and understand its limits.”</div>
+
+<h2>Final thought</h2>
+<div class="closing">
+<h2>Knowing the technique is not enough.</h2>
+<p>You also need to know when it applies, how much to apply, what conditions can change the outcome, how to monitor the result, and when to stop.</p>
+<p><strong>Knowing the technique makes you dangerous. Knowing the limits makes you competent.</strong></p>
+</div>
+
+<h2>Sources and further reading</h2>
+<p>The links below support the technical and public-facing claims in this article. They are not all the same type of source: some are manufacturer or professional guidance, some are government communication guidance, and some are journalism documenting specific incidents. The article's examples are simplified illustrations, not substitutes for engineering specifications, clinical advice, or institutional safety procedures.</p>
+<ol class="source-list">
+<li><a href="https://www.intel.com/content/www/us/en/gaming/resources/how-to-apply-thermal-paste.html" target="_blank" rel="noopener">Intel — How to Apply Thermal Paste</a><small>Manufacturer guidance on thermal paste quantity and application.</small></li>
+<li><a href="https://docs.amd.com/r/en-US/am013-versal-pkg-pinout/Guidelines-for-Thermal-Interface-Materials" target="_blank" rel="noopener">AMD — Guidelines for Thermal Interface Materials</a><small>Package-specific guidance on amount, pressure, and thermal interface design.</small></li>
+<li><a href="https://americas.fujielectric.com/best-practices-for-thermal-interface-materials-in-power-modules/" target="_blank" rel="noopener">Fuji Electric — Best Practices for Thermal Interface Materials in Power Modules</a><small>Explains interface thickness, air gaps, mounting pressure, and package-specific requirements.</small></li>
+<li><a href="https://www.holley.com/blog/post/how_to_tune_your_holley_carburetor_for_driving_at_high_altitude/" target="_blank" rel="noopener">Holley — How to Tune Your Holley Carburetor for Driving at High Altitude</a><small>Explains altitude, air density, air-fuel ratio, and carburetor tuning.</small></li>
+<li><a href="https://www.cement.org/cement-concrete/applications-of-cement/" target="_blank" rel="noopener">American Cement Association — Applications of Cement</a><small>Concrete proportioning, water-cement ratio, hydration, placement, and curing.</small></li>
+<li><a href="https://www.concrete.org/frequentlyaskedquestions/faqid/789.aspx" target="_blank" rel="noopener">American Concrete Institute — What Is Curing?</a><small>Defines curing and explains moisture and temperature conditions for hydration and strength development.</small></li>
+<li><a href="https://apnews.com/article/police-academy-recruits-deaths-investigation-sickle-cell-14362b1a86d648967645986cfb4529c8" target="_blank" rel="noopener">Associated Press — Investigation: Dozens of police recruits have died while training to become officers (18 February 2025)</a><small>Journalistic investigation into deaths during US law-enforcement academy training.</small></li>
+<li><a href="https://en.yna.co.kr/view/AEN20240627005700315" target="_blank" rel="noopener">Yonhap News Agency — Army commanders indicted for death of recruit during disciplinary training</a><small>Reports that commanders were referred to prosecutors after an investigation into an unlawful disciplinary session; the article distinguishes allegations, investigative findings, and subsequent legal proceedings.</small></li>
+<li><a href="https://www.cdc.gov/nceh/clearwriting/health-communication-empathy.html" target="_blank" rel="noopener">CDC — How to Use Empathy in Health Communication</a><small>Practical advice on clear, specific, manageable health actions.</small></li>
+<li><a href="https://www.cdc.gov/cerc/media/pdfs/CERC_Psychology_of_a_Crisis.pdf" target="_blank" rel="noopener">CDC / CERC — Psychology of a Crisis</a><small>Discusses fear, uncertainty, information needs, and action messages in crisis communication.</small></li>
+<li><a href="https://www.apa.org/ptsd-guideline/patients-and-families/exposure-therapy" target="_blank" rel="noopener">American Psychological Association — What Is Exposure Therapy?</a><small>Explains exposure therapy and different pacing approaches, including graded exposure and flooding.</small></li>
+<li><a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/facing-your-fears/" target="_blank" rel="noopener">NHS — Facing Your Fears</a><small>Public-facing guidance on breaking fears into manageable steps and progressing gradually.</small></li>
+</ol>
+<div class="footer">A systems-thinking reflection. Technical settings must follow the exact manufacturer's documentation and qualified engineering judgment. Medical and psychological interventions should be selected and delivered by appropriately qualified professionals. News reports describe specific investigations and allegations; they should not be generalized to every training institution.</div>
+</article>
+</main>
+<script>
+(function(){const hs=document.querySelectorAll('.body h2');const box=document.getElementById('navLinks');hs.forEach((h,i)=>{const id='part-'+(i+1);h.id=id;const a=document.createElement('a');a.href='#'+id;a.textContent=h.textContent;box.appendChild(a)});const btn=document.getElementById('navToggle');btn.addEventListener('click',()=>{document.body.classList.toggle('nav-hidden');btn.textContent=document.body.classList.contains('nav-hidden')?'☰ Show contents':'☰ Hide contents'});if('IntersectionObserver'in window){const links=[...box.querySelectorAll('a')];const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}),{rootMargin:'-15% 0px -72% 0px'});hs.forEach(h=>io.observe(h))}})();
+</script>
+</body>
+</html>
+
+        </article>
+        
+        <div class="mt-16 mb-12 notranslate">
+            <div class="mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 text-center shadow-sm">
+                
+                <h3 class="text-xl font-bold text-navy-900 mb-2">Follow Horizon Scanning</h3>
+                <p class="text-sm text-slate-500 mb-5">Get new insights and foresight articles delivered to your inbox.</p>
+                <style>
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview{display:flex!important;flex-direction:row!important;align-items:center!important;gap:8px!important;margin:0!important;padding:0!important;max-width:none!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview,.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview *{box-sizing:border-box!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-heading{display:none!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-heading h5{margin:0!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-input-field{margin:0!important;flex:1 1 auto!important;width:auto!important;min-width:0!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-input-field input{width:100%!important;height:38px!important;border-radius:7px!important;border:1px solid #cbd5e1!important;background:#fff!important;color:#0f172a!important;font-family:Arial,sans-serif!important;font-size:14px!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-input-field input::placeholder{color:#64748b!important;opacity:1!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-submit-button{margin:0!important;flex:0 0 112px!important;width:112px!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-submit-button button{width:100%!important;height:38px!important;border:0!important;border-radius:7px!important;line-height:normal!important;background:#0d9488!important;color:#fff!important;font-family:Arial,sans-serif!important;font-weight:700!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .powered-by-line{color:#64748b!important;font-family:Arial,sans-serif!important;font-size:10px!important;margin-top:3px!important}
+                    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .powered-by-line img{height:1.1em!important;max-height:1.1em!important}
+                @media(max-width:520px){.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview{flex-wrap:wrap!important}.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-input-field{flex:1 1 100%!important}.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-submit-button{flex:1 1 100%!important;width:100%!important}}
+                    @media(max-width:520px){.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview{flex-wrap:wrap!important}.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-input-field{flex:1 1 100%!important}.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .preview-submit-button{flex:1 1 100%!important;width:100%!important}}
+            </style>
+                <div class="followit--follow-form-container" attr-a attr-b attr-c attr-d attr-e attr-f>
+                    <form action="https://api.follow.it/subscription-form/L2JvNTVzV3R6M3BzMnFqOHhoaTE5NDJXNGM3WVE0R2hnODd2NjFoaUpUUCtVckxTL0QxY0VENlZhQjM2VjZWZ2VrczNLUDdKbmxRcjFiQndZQ1FOYWF5d0YrWEtnM3dkMVhFZk5sMzVFcGhDeHhENmtRVEQ4RTlsb3ZlcG4yLzJ8K2RNb3hFM0x1cFUvSnZiWEx3NUlQRlNvaUdMMmkrRTNGWkh4MTNNdGwwbz0=/8" method="post">
+                        <div class="form-preview" style="background-color:#fff;position:relative;border:0">
+                            <div class="preview-heading"><h5 style="font-family:Arial;font-weight:bold;color:#0f172a;font-size:16px;text-align:center">Follow Horizon Scanning</h5></div>
+                            <div class="preview-input-field"><input type="email" name="email" required placeholder="Enter your email address" spellcheck="false" aria-label="Email address"></div>
+                            <div class="preview-submit-button"><button type="submit">Follow</button></div>
+                        </div>
+                    </form>
+                    <a href="https://follow.it" class="powered-by-line">Powered by <img src="https://follow.it/images/colored-logo.svg" alt="follow.it" height="17"></a>
+                </div>
+                <div class="mt-2 pt-1">
+                    <a href="https://horizon-scanning.org/feed.xml" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-teal-700 hover:text-teal-800"><i class="ph-bold ph-rss"></i> Prefer an RSS reader? Open the RSS feed</a>
+                </div>
+                <p class="mt-1 text-[10px] text-slate-400">You can unsubscribe at any time.</p>
+            </div>
+        </div>
+
+        <div class="mt-16 pt-8 border-t border-slate-200 text-center notranslate">
+            <h3 class="text-xl font-bold text-navy-900 mb-4">Share this insight</h3>
+            <div class="flex justify-center gap-4">
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhorizon-scanning.org%2Fblog%2Farticle%2Fsame-theory-same-technique-why-are-the-results-so-different.html" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-[#0A66C2] hover:text-white transition-all shadow-sm hover:shadow"><i class="ph-fill ph-linkedin-logo text-xl"></i></a>
+                <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fhorizon-scanning.org%2Fblog%2Farticle%2Fsame-theory-same-technique-why-are-the-results-so-different.html&text=Same%20Theory%2C%20Same%20Technique.%20Why%20Are%20the%20Results%20So%20Different%3F" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-[#1DA1F2] hover:text-white transition-all shadow-sm hover:shadow"><i class="ph-fill ph-twitter-logo text-xl"></i></a>
+                <a href="https://api.whatsapp.com/send?text=Same%20Theory%2C%20Same%20Technique.%20Why%20Are%20the%20Results%20So%20Different%3F%20-%20https%3A%2F%2Fhorizon-scanning.org%2Fblog%2Farticle%2Fsame-theory-same-technique-why-are-the-results-so-different.html" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-[#25D366] hover:text-white transition-all shadow-sm hover:shadow"><i class="ph-fill ph-whatsapp-logo text-xl"></i></a>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
+    
