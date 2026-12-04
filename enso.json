@@ -993,5 +993,11 @@
     "oni_value": 2.51,
     "status": "El Ni\u00f1o",
     "periode": "ASO 2026"
+  },
+  {
+    "date": "2026-12-04",
+    "oni_value": 2.73,
+    "status": "El Ni\u00f1o",
+    "periode": "SON 2026"
   }
 ]
